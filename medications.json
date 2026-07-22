@@ -1,0 +1,56 @@
+[
+  {
+    "id": "94b1d276-067c-4668-a28e-dbcc028b946f",
+    "name": "Ibuprofeno",
+    "dosage": "1cp",
+    "times": [
+      "12:40",
+      "20:40",
+      "04:40"
+    ],
+    "start_date": "2026-07-22",
+    "interval_hours": 8,
+    "repeat_days": 5,
+    "active": true,
+    "notes": "",
+    "last_taken": {
+      "2026-07-22 12:40": "2026-07-22"
+    }
+  },
+  {
+    "id": "e68b9dae-31b8-45be-af2d-e914decf05c0",
+    "name": "Amoxicilina",
+    "dosage": "1cp",
+    "times": [
+      "12:40",
+      "20:40",
+      "04:40"
+    ],
+    "start_date": "2026-07-22",
+    "interval_hours": 8,
+    "repeat_days": 7,
+    "active": true,
+    "notes": "",
+    "last_taken": {
+      "2026-07-22 12:40": "2026-07-22"
+    }
+  },
+  {
+    "id": "c2bf464a-73aa-4844-b7dc-0b2b0daa7abd",
+    "name": "Ambroxol",
+    "dosage": "10ml",
+    "times": [
+      "14:40",
+      "22:40",
+      "06:40"
+    ],
+    "start_date": "2026-07-22",
+    "interval_hours": 8,
+    "repeat_days": 5,
+    "active": true,
+    "notes": "",
+    "last_taken": {
+      "2026-07-22 14:40": "2026-07-22"
+    }
+  }
+]
